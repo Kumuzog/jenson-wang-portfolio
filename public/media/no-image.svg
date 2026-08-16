@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#16120d"/>
+  <rect x="36" y="36" width="1528" height="928" fill="none" stroke="#7a6748" stroke-width="1.5"/>
+  <rect x="56" y="56" width="1488" height="888" fill="none" stroke="#7a6748" stroke-width="0.6" opacity="0.7"/>
+
+  <!-- 五线谱 -->
+  <g stroke="#a88c5f" stroke-width="1.2" opacity="0.55">
+    <line x1="620" y1="360" x2="980" y2="360"/>
+    <line x1="620" y1="380" x2="980" y2="380"/>
+    <line x1="620" y1="400" x2="980" y2="400"/>
+    <line x1="620" y1="420" x2="980" y2="420"/>
+    <line x1="620" y1="440" x2="980" y2="440"/>
+  </g>
+
+  <!-- 高音谱号轮廓 -->
+  <path d="M640 468 C 626 452 626 430 640 416 C 652 404 668 404 674 418 C 678 428 670 440 660 444 C 648 449 640 458 640 468 C 640 482 652 490 664 486 C 676 482 680 470 674 458 C 666 442 648 432 640 418"
+        fill="none" stroke="#c7a86a" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- 音符 -->
+  <g fill="#c7a86a">
+    <ellipse cx="760" cy="440" rx="14" ry="10" transform="rotate(-18 760 440)"/>
+    <line x1="773" y1="438" x2="773" y2="368" stroke="#c7a86a" stroke-width="2.5"/>
+    <path d="M773 368 C 788 376 792 396 780 404" fill="none" stroke="#c7a86a" stroke-width="2.5"/>
+    <ellipse cx="880" cy="420" rx="12" ry="9" transform="rotate(-18 880 420)"/>
+    <line x1="891" y1="419" x2="891" y2="352" stroke="#c7a86a" stroke-width="2.5"/>
+    <path d="M891 352 C 905 360 908 378 898 386" fill="none" stroke="#c7a86a" stroke-width="2.5"/>
+  </g>
+
+  <text x="800" y="590" text-anchor="middle" font-family="'Noto Serif SC','Source Han Serif SC','Songti SC','SimSun',serif" font-size="64" letter-spacing="10" fill="#e8ddc8">暂无图片</text>
+  <text x="800" y="650" text-anchor="middle" font-family="'Cormorant Garamond','Georgia',serif" font-size="26" letter-spacing="8" fill="#a88c5f">NO IMAGE YET</text>
+</svg>

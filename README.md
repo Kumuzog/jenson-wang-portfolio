@@ -1,0 +1,65 @@
+# Jenson Wang — 个人作品集网站
+
+React + Vite 实现的个人作品集，面向 PC 端展示（版心约 1700px），整体风格：古典、高级、克制、浪漫主义。
+
+> 上线 / 部署 / 让搜索引擎收录的完整步骤见 [`DEPLOY.md`](./DEPLOY.md)。
+
+## 运行
+
+```bash
+cd site
+npm install
+npm run dev      # 开发预览，默认 http://localhost:5173
+npm run build    # 生产构建，输出到 dist/
+npm run preview  # 预览构建产物
+```
+
+## 目录结构
+
+```
+site/
+├── index.html              # 入口（字体、meta）
+├── vite.config.js
+├── public/media/           # 静态资源（封面、音频、视频、曲谱、占位图）
+│   ├── no-image.svg        # “暂无图片”占位图
+│   ├── covers/             # 作品封面
+│   ├── audio/              # 音频（symphony / preludes / early / archive）
+│   ├── video/              # 视频（hero 背景 + 作品视频）
+│   └── score/              # 曲谱 PDF
+└── src/
+    ├── main.jsx
+    ├── App.jsx
+    ├── index.css           # 全部样式
+    ├── data/
+    │   ├── profile.js      # 个人信息、优势、导航（联系方式在此修改）
+    │   └── works.js        # 作品清单（标题/封面/鸣谢/音频/视频/曲谱）
+    └── components/         # Navbar / Hero / About / Projects / ProjectModal / Strengths / Footer / Reveal
+```
+
+## 你需要补充/替换的内容
+
+1. **Hero 视频背景**：当前临时使用《音画与交响诗“告别”》的视频。把你的正式背景视频放到
+   `public/media/video/`，然后改 `src/components/Hero.jsx` 里的 `<source src=...>` 与 poster 封面。
+
+2. **人物照/头像**：`src/components/About.jsx` 目前是 `JW` 字样的占位框。把照片放进
+   `public/media/`（例如 `portrait.jpg`），把 `.portrait__frame` 内替换为 `<img>` 即可。
+
+3. **联系方式**：`src/data/profile.js` 中的 `email`、`netease`、`location` 目前是占位，请替换为真实信息。
+
+4. **项目数据**：`src/data/profile.js` 的 `stats`（原创作品数 / 已出版数 / 专辑数 / 体裁数）目前是估算，
+   请给我准确数字后替换。
+
+5. **作品素材补齐**：目前只导入了部分轻量素材作为可运行的基础版本。完整素材（各作品的高清 WAV 音频、
+   全部视频、全部曲谱）请后续补充，或由我把它们批量导入 `public/media/` 并更新 `src/data/works.js` 中的
+   `audio` / `video` / `score` 字段。
+
+   - 无封面的作品会自动使用 `public/media/no-image.svg`（“暂无图片”）。
+   - 音频未导入的曲目在弹窗中会显示「音频待导入」。
+
+## 页面模块
+
+1. 全屏 Hero（视频背景 + 大标题 + 导航 + 联系按钮）
+2. 个人经历（人物框 + 介绍 + 联系方式 + 项目数据）
+3. 精选项目（大卡片展示作品封面，点击进入详情：封面 / 标题 / 鸣谢 / 曲谱 / 视频 / 音频）
+4. 创作领域（能力卡片）
+5. 底部联系（整屏收尾页）

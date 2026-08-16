@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.local
+npm-debug.log*
+
+# 大媒体不上传 git（音频/视频单独放对象存储 + CDN，上线后由我改代码引用）
+public/media/audio/
+public/media/video/
