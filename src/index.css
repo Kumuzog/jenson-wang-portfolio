@@ -258,7 +258,7 @@ a {
   overflow: hidden;
 }
 
-.hero__video {
+.hero__bg {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -1125,7 +1125,12 @@ a {
   letter-spacing: 0.04em;
 }
 
-.footer__cta {
+.footer__actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
   margin-top: 46px;
 }
 

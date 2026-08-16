@@ -15,9 +15,14 @@ export default function Footer() {
             <span />
           </div>
           <p className="footer__line">如果你有一段旋律尚未落地，或是一个故事需要声音，欢迎在网易云音乐与我交流。</p>
-          <a className="btn btn--solid footer__cta" href={profile.netease} target="_blank" rel="noreferrer">
-            前往网易云音乐
-          </a>
+          <div className="footer__actions">
+            <a className="btn btn--solid footer__cta" href={profile.netease} target="_blank" rel="noreferrer">
+              前往网易云音乐
+            </a>
+            <a className="btn btn--ghost footer__cta" href={profile.bilibili} target="_blank" rel="noreferrer">
+              前往B站
+            </a>
+          </div>
         </Reveal>
 
         <div className="footer__meta">

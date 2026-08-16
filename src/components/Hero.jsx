@@ -5,16 +5,7 @@ export default function Hero() {
 
   return (
     <section className="hero" id="home">
-      <video
-        className="hero__video"
-        autoPlay
-        muted
-        loop
-        playsInline
-        poster="/media/hero-poster.jpg"
-      >
-        <source src="/media/video/hero-scenery.mp4" type="video/mp4" />
-      </video>
+      <img className="hero__bg" src="/media/hero-bg.jpg" alt="" />
       <div className="hero__overlay" />
       <div className="hero__grain" />
 
