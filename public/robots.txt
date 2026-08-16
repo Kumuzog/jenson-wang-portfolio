@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://fluffy-gnome-b6154e.netlify.app/sitemap.xml
+Disallow: /
