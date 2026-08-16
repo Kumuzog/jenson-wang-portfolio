@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# TODO: 把下面域名替换为你的正式域名
-Sitemap: https://www.jensonwang.com/sitemap.xml
+Sitemap: https://fluffy-gnome-b6154e.netlify.app/sitemap.xml
