@@ -13,7 +13,7 @@ export default function Hero() {
         playsInline
         poster="/media/hero-poster.jpg"
       >
-        <source src="https://jenson-media.oss-cn-hangzhou.aliyuncs.com/video/hero-scenery.mp4" type="video/mp4" />
+        <source src="/media/video/hero-scenery.mp4" type="video/mp4" />
       </video>
       <div className="hero__overlay" />
       <div className="hero__grain" />
