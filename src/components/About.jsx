@@ -45,6 +45,12 @@ export default function About() {
                   </a>
                 </div>
                 <div className="about__contact-item">
+                  <span className="about__contact-label">B站</span>
+                  <a href={profile.bilibili} target="_blank" rel="noreferrer">
+                    Jenson Wang
+                  </a>
+                </div>
+                <div className="about__contact-item">
                   <span className="about__contact-label">所在地</span>
                   <span>{profile.location}</span>
                 </div>

@@ -25,6 +25,10 @@ export default function Footer() {
             网易云音乐
           </a>
           <span>·</span>
+          <a href={profile.bilibili} target="_blank" rel="noreferrer">
+            B站
+          </a>
+          <span>·</span>
           <span>{profile.location}</span>
         </div>
 

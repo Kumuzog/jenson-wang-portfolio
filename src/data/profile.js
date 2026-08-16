@@ -14,6 +14,8 @@ export const profile = {
   // 联系方式（邮箱暂不公开）
   netease: 'https://163cn.tv/bddYPgaF',
   neteaseLabel: '网易云音乐 · 分享歌手 Jenson Wang',
+  bilibili: 'https://space.bilibili.com/480276845',
+  bilibiliLabel: 'B站 · Jenson Wang',
   location: '中国 · China',
   stats: [
     { value: '30+', label: '原创作品' },
