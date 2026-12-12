@@ -40,7 +40,7 @@ export default function Preview() {
                 <img
                   src="/media/preview/dawn.jpg"
                   alt="新曲预告封面：日出与手写曲谱"
-                  loading="lazy"
+                  decoding="async"
                 />
                 <span className="preview__poster-shade" />
                 <span className="preview__play" aria-hidden="true">
