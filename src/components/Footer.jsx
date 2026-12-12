@@ -14,7 +14,7 @@ export default function Footer() {
           <div className="footer__rule">
             <span />
           </div>
-          <p className="footer__line">如果你有一段旋律尚未落地，或是一个故事需要声音，欢迎在网易云音乐与我交流。</p>
+          <p className="footer__line">这是聆听者着暂居的地方。这里至少可以恣意言语，不用担心所谓的表达。</p>
           <div className="footer__actions">
             <a className="btn btn--solid footer__cta" href={profile.netease} target="_blank" rel="noreferrer">
               前往网易云音乐
@@ -38,7 +38,7 @@ export default function Footer() {
         </div>
 
         <p className="footer__copyright">
-          © 2025 Jenson Wang · 主要创作浪漫主义作品
+          © 2026 Jenson Wang · 浪漫主义作品 · 现代主义作作品 · 中国民族作品
         </p>
       </div>
     </footer>

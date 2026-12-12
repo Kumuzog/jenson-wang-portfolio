@@ -29,7 +29,7 @@ export default function Preview() {
             {playing ? (
               <iframe
                 src={EMBED_URL}
-                title="新曲预告 · 在凌晨的杭州，一个人等待日出"
+                title="新曲预告 · 幻想曲"
                 allowFullScreen
                 scrolling="no"
                 frameBorder="0"
