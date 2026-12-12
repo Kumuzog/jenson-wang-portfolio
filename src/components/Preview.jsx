@@ -5,8 +5,13 @@ const VIDEO_URL = 'https://www.bilibili.com/video/BV1XRC3zjEVt/'
 const EMBED_URL =
   'https://player.bilibili.com/player.html?bvid=BV1XRC3zjEVt&page=1&high_quality=1&danmaku=0&autoplay=1'
 
+// 80×45 的封面缩略图（约 1KB），用作加载中的占位，避免出现纯黑块
+const TINY_COVER =
+  'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDABQODxIPDRQSERIXFhQYHzMhHxwcHz8tLyUzSkFOTUlBSEZSXHZkUldvWEZIZoxob3p9hIWET2ORm4+AmnaBhL//2wBDARYXFx8bHzwhITx/VEhUf39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f39/f3//wAARCAAtAFADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDnwtOC0rA7eOtOCP2Ip3JEXBOAQT6U5dpOARn0pRE2BzzTliYKMH5gOvWi4wC/SnBc0wRMDlV5x/d/PtUghYKfLABPHTFFwsJspClOMLRjKgH6UhhZBkd+OD0ouFhNtJtoKnbzIMZ7tinxr8o53Dsc5ouBEyblx0pyxAHIqL7TEDgyL+dTRyqwyrAj2NRcqxIsfvUgi+tNVx61Ksg9alzKUAEPuaeIPc0qyrVmBkY4I/Ws5VbGkaVyt5HuaaYcdzWheBIW2qV+obOaz5J0BOWA/GlGrzbBKlYiMA/vGkCbe+eaRrpM43rn61E93GOsij8a05mRyowaVWZfukj6UlFamY8TyjpI350v2ibH+tf86joosFx4mlDFhI2T1OaDNKesjn/gRplFFh3Y4yu3V2P400kk5JzRRQK4UUUUAf/Z'
+
 export default function Preview() {
   const [playing, setPlaying] = useState(false)
+  const [loaded, setLoaded] = useState(false)
 
   return (
     <section className="preview section" id="preview">
@@ -36,11 +41,14 @@ export default function Preview() {
                 className="preview__poster"
                 onClick={() => setPlaying(true)}
                 aria-label="播放新曲预告视频"
+                style={{ backgroundImage: `url("${TINY_COVER}")` }}
               >
                 <img
+                  className={loaded ? 'is-loaded' : ''}
                   src="/media/preview/dawn.jpg"
                   alt="新曲预告封面：日出与手写曲谱"
                   decoding="async"
+                  onLoad={() => setLoaded(true)}
                 />
                 <span className="preview__poster-shade" />
                 <span className="preview__play" aria-hidden="true">
