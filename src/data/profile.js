@@ -68,6 +68,7 @@ export const strengths = [
 export const nav = [
   { id: 'about', label: '关于', en: 'About' },
   { id: 'notice', label: '公告', en: 'Notice' },
+  { id: 'preview', label: '预告', en: 'Preview' },
   { id: 'works', label: '作品', en: 'Works' },
   { id: 'strengths', label: '优势', en: 'Craft' },
   { id: 'contact', label: '联系', en: 'Contact' },
