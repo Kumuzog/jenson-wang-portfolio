@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { featuredWorks, archiveWorks } from '../data/works.js'
+import { featuredWorks } from '../data/works.js'
 import Reveal from './Reveal.jsx'
 import ProjectModal from './ProjectModal.jsx'
 
@@ -7,6 +7,7 @@ const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX']
 
 export default function Projects() {
   const [selected, setSelected] = useState(null)
+  const single = featuredWorks.length === 1
 
   return (
     <section className="works section" id="works">
@@ -19,7 +20,7 @@ export default function Projects() {
           <span className="section-head__rule" />
         </Reveal>
 
-        <div className="works__grid">
+        <div className={`works__grid ${single ? 'works__grid--single' : ''}`}>
           {featuredWorks.map((work, i) => (
             <Reveal
               key={work.id}
@@ -44,30 +45,6 @@ export default function Projects() {
                   {work.credits && (
                     <p className="project-card__credits">鸣谢 · {work.credits}</p>
                   )}
-                </div>
-              </article>
-            </Reveal>
-          ))}
-        </div>
-
-        <Reveal className="works__archive-head">
-          <h3>
-            更多作品 <em>Archive</em>
-          </h3>
-          <span className="works__archive-rule" />
-        </Reveal>
-
-        <div className="works__archive">
-          {archiveWorks.map((work) => (
-            <Reveal key={work.id} className="mini-card">
-              <article onClick={() => setSelected(work)}>
-                <div className="mini-card__media">
-                  <img src={work.cover} alt={work.title} loading="lazy" />
-                </div>
-                <div className="mini-card__body">
-                  <span className="mini-card__category">{work.category}</span>
-                  <h4 className="mini-card__title">{work.title}</h4>
-                  <p className="mini-card__subtitle">{work.subtitle}</p>
                 </div>
               </article>
             </Reveal>

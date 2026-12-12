@@ -641,6 +641,13 @@ a {
   gap: clamp(28px, 3.5vw, 64px);
 }
 
+/* 只有一部精选作品时：居中、限制宽度 */
+.works__grid--single {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 860px;
+  margin: 0 auto;
+}
+
 .project-card article {
   cursor: pointer;
 }
@@ -761,95 +768,6 @@ a {
   font-family: var(--sans);
   font-size: 12px;
   letter-spacing: 0.14em;
-  color: var(--ink-faint);
-}
-
-/* ---------- 更多作品 ---------- */
-.works__archive-head {
-  margin: clamp(90px, 11vw, 150px) 0 clamp(40px, 5vw, 64px);
-  display: flex;
-  align-items: center;
-  gap: 26px;
-}
-
-.works__archive-head h3 {
-  font-size: clamp(24px, 2.6vw, 34px);
-  font-weight: 400;
-  letter-spacing: 0.08em;
-  white-space: nowrap;
-}
-
-.works__archive-head h3 em {
-  font-style: italic;
-  font-weight: 300;
-  color: var(--ink-dim);
-  margin-left: 12px;
-}
-
-.works__archive-rule {
-  flex: 1;
-  height: 1px;
-  background: var(--line-soft);
-}
-
-.works__archive {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(22px, 2.4vw, 40px);
-}
-
-.mini-card article {
-  cursor: pointer;
-  transition: transform 0.5s ease;
-}
-
-.mini-card article:hover {
-  transform: translateY(-6px);
-}
-
-.mini-card__media {
-  overflow: hidden;
-  background: var(--bg-3);
-  border: 1px solid var(--line-soft);
-}
-
-.mini-card__media img {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  filter: saturate(0.88);
-  transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1), filter 0.6s ease;
-}
-
-.mini-card article:hover .mini-card__media img {
-  transform: scale(1.06);
-  filter: saturate(1);
-}
-
-.mini-card__body {
-  padding: 20px 2px 0;
-}
-
-.mini-card__category {
-  font-family: var(--sans);
-  font-size: 11px;
-  letter-spacing: 0.26em;
-  color: var(--gold);
-}
-
-.mini-card__title {
-  margin-top: 10px;
-  font-size: 20px;
-  font-weight: 400;
-  letter-spacing: 0.05em;
-  line-height: 1.3;
-}
-
-.mini-card__subtitle {
-  margin-top: 6px;
-  font-style: italic;
-  font-weight: 300;
-  font-size: 13.5px;
   color: var(--ink-faint);
 }
 
@@ -1296,9 +1214,6 @@ a {
   .portrait {
     max-width: 420px;
   }
-  .works__archive {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
   .strengths__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1343,7 +1258,6 @@ a {
 }
 
 @media (max-width: 560px) {
-  .works__archive,
   .strengths__grid {
     grid-template-columns: 1fr;
   }
