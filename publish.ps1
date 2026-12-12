@@ -41,7 +41,7 @@ if (-not $pushed) { throw '推送失败：通常是 github.com 连不上，换�
 
 Write-Host '[4/4] 等 Netlify 部署（一般 15~60 秒）...' -ForegroundColor Cyan
 $old = Get-BuildHash((Invoke-WebRequest $siteUrl -UseBasicParsing).Content)
-for ($i = 1; $i -le 20; $i++) {
+for ($i = 1; $i -le 40; $i++) {
   Start-Sleep -Seconds 6
   try {
     $html = (Invoke-WebRequest $siteUrl -UseBasicParsing -Headers @{ 'Cache-Control' = 'no-cache' }).Content
@@ -52,4 +52,5 @@ for ($i = 1; $i -le 20; $i++) {
     }
   } catch { }
 }
-Write-Host '推送成功，但 2 分钟内没检测到新构建，去 Netlify 面板看 Deploys。' -ForegroundColor Yellow
+Write-Host '推送成功。如果这次改的是文字/样式，通常是 Netlify 还在构建；如果只改了说明文档或脚本，打包产物不变属于正常，直接刷新网站确认即可。' -ForegroundColor Yellow
+exit 0

@@ -1,5 +1,10 @@
 # 上线 & 让所有人能搜到（部署 + SEO 收录指南）
 
+> **现状（已上线）**：网站跑在 https://fluffy-gnome-b6154e.netlify.app 。
+> 仓库 `Kumuzog/jenson-wang-portfolio` 的 `main` 分支一有新推送，Netlify 就自动构建部署（约 15~60 秒）。
+> 日常改内容 → 双击 `site/publish.cmd` 即可，详见 README「日常更新与发布」。
+> 下面「第一步 Vercel」是换平台时的备用方案，不换平台就不用做。
+
 目标：把本机 `localhost` 上的网站发布到公网，并让 Google / Bing / 百度能搜到。
 
 ---

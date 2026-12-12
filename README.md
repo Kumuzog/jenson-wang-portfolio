@@ -4,6 +4,34 @@ React + Vite 实现的个人作品集，面向 PC 端展示（版心约 1700px�
 
 > 上线 / 部署 / 让搜索引擎收录的完整步骤见 [`DEPLOY.md`](./DEPLOY.md)。
 
+## 日常更新与发布
+
+改内容 → 双击 `publish.cmd`（或在 site 目录执行 `.\publish.ps1 "说明"`）→ 约半分钟自动上线。
+
+| 想改什么 | 改哪个文件 |
+| --- | --- |
+| 公告 | `src/data/announcements.js`（数组越靠前越新，字段 date / tag / title / body） |
+| 新曲预告（视频、标题、文案） | `src/components/Preview.jsx`（换 bvid 与文字）；封面 `public/media/preview/dawn.jpg` |
+| 精选作品 | `src/data/works.js` |
+| 联系方式 / 导航 / 数据 | `src/data/profile.js` |
+| 板块顺序、增删板块 | `src/App.jsx` |
+| 颜色、字号、间距 | `src/index.css` |
+| 站点标题 / 描述 / SEO | `index.html` |
+
+发布脚本做的事：`npm run build` → `git commit` → `git push`（失败自动重试）→ 等 Netlify 自动部署。
+手动发布等价于：
+
+```powershell
+cd site
+npm run build
+git add -A
+git commit -m "更新公告"
+git push origin main
+```
+
+网络不好时 `git push` 会报 `Connection was reset` 或 `port 443` 超时，这是 github.com 连不上，
+重跑一次即可；脚本里已带 6 次自动重试。
+
 ## 运行
 
 ```bash
