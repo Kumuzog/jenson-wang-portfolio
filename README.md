@@ -32,9 +32,16 @@ site/
     ├── index.css           # 全部样式
     ├── data/
     │   ├── profile.js      # 个人信息、优势、导航（联系方式在此修改）
+    │   ├── announcements.js # 公告栏内容（日期 / 标签 / 标题 / 正文）
     │   └── works.js        # 作品清单（标题/封面/鸣谢/音频/视频/曲谱）
-    └── components/         # Navbar / Hero / About / Projects / ProjectModal / Strengths / Footer / Reveal
+    └── components/         # Navbar / Hero / About / Announcements / Projects / ProjectModal / Strengths / Footer / Reveal
 ```
+
+## 公告栏怎么更新
+
+公告写在 `src/data/announcements.js`：数组越靠前越新，页面从上到下就是新 → 旧。
+每条包含 `date`（日期）、`tag`（小标签）、`title`（标题）、`body`（正文）。
+改完执行 `npm run build` 并推送，Netlify 会自动重新部署。
 
 ## 你需要补充/替换的内容
 

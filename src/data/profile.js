@@ -67,6 +67,7 @@ export const strengths = [
 // 导航
 export const nav = [
   { id: 'about', label: '关于', en: 'About' },
+  { id: 'notice', label: '公告', en: 'Notice' },
   { id: 'works', label: '作品', en: 'Works' },
   { id: 'strengths', label: '优势', en: 'Craft' },
   { id: 'contact', label: '联系', en: 'Contact' },

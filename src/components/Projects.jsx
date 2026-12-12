@@ -12,7 +12,7 @@ export default function Projects() {
     <section className="works section" id="works">
       <div className="container">
         <Reveal className="section-head">
-          <span className="section-head__no">02</span>
+          <span className="section-head__no">03</span>
           <h2 className="section-head__title">
             精选作品 <em>Selected Works</em>
           </h2>

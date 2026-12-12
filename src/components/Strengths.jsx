@@ -6,7 +6,7 @@ export default function Strengths() {
     <section className="strengths section" id="strengths">
       <div className="container">
         <Reveal className="section-head">
-          <span className="section-head__no">03</span>
+          <span className="section-head__no">04</span>
           <h2 className="section-head__title">
             创作领域 <em>Craft</em>
           </h2>

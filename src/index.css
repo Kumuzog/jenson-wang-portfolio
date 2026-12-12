@@ -542,6 +542,94 @@ a {
   color: var(--ink-faint);
 }
 
+/* ---------- 公告 ---------- */
+.notice {
+  border-top: 1px solid var(--line-soft);
+}
+
+.notice__list {
+  border-top: 1px solid var(--line);
+}
+
+.notice__empty {
+  padding: 70px 0;
+  font-family: var(--sans);
+  font-size: 13px;
+  letter-spacing: 0.3em;
+  color: var(--ink-faint);
+}
+
+.notice-item {
+  display: grid;
+  grid-template-columns: clamp(150px, 15vw, 230px) minmax(0, 1fr);
+  gap: clamp(28px, 5vw, 90px);
+  padding: clamp(30px, 3.6vw, 48px) 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.notice-item__aside {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  padding-top: 7px;
+}
+
+.notice-item__date {
+  font-size: clamp(20px, 1.9vw, 26px);
+  font-weight: 300;
+  letter-spacing: 0.12em;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.notice-item__tag {
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  border: 1px solid var(--line);
+  padding: 4px 10px;
+}
+
+.notice-item__title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: clamp(23px, 2.3vw, 31px);
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  line-height: 1.35;
+  transition: color 0.35s ease;
+}
+
+.notice-item:hover .notice-item__title {
+  color: var(--gold);
+}
+
+.notice-item__new {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+  text-indent: 0.3em;
+  color: var(--gold);
+  border: 1px solid rgba(198, 164, 105, 0.45);
+  padding: 3px 6px 3px 8px;
+  transform: translateY(1px);
+}
+
+.notice-item__text {
+  margin-top: 14px;
+  max-width: 900px;
+  color: var(--ink-dim);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
 /* ---------- 精选作品 ---------- */
 .works {
   background: var(--bg-2);
@@ -1228,6 +1316,16 @@ a {
   }
   .about__stats {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .notice-item {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .notice-item__aside {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 16px;
+    padding-top: 0;
   }
   .modal__panel {
     grid-template-columns: 1fr;
