@@ -803,7 +803,7 @@ a {
   height: 100%;
   padding: 0;
   border: 0;
-  background: #000;
+  background: radial-gradient(120% 100% at 50% 100%, #2a1d10 0%, #14100c 55%, #0b0806 100%);
   cursor: pointer;
   overflow: hidden;
 }
